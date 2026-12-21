@@ -4,7 +4,7 @@ import { NavLinks } from "@/components/site/nav-links";
 
 export function SiteHeader() {
   return (
-    <header className="mb-12 flex shrink-0 flex-col items-start gap-2 text-[20px] md:sticky md:top-[8vh] md:mb-0 md:w-[176px] md:self-start">
+    <header className="mb-12 flex flex-col items-start gap-2 text-[20px] lg:fixed lg:top-[8vh] lg:left-8 lg:mb-0">
       <Link
         href="/"
         className="font-bold tracking-[-0.01em] text-ink no-underline"
