@@ -73,12 +73,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Skip to content
         </a>
-        <div className="relative z-10 mx-auto flex min-h-dvh w-full max-w-[600px] flex-col px-8 pt-[8vh] pb-6">
+        <div className="relative z-10 mx-auto flex min-h-dvh w-full max-w-[600px] flex-col px-8 pt-[8vh] pb-6 md:max-w-[904px] md:flex-row md:gap-16">
           <SiteHeader />
-          <main id="content" tabIndex={-1} className="page-enter flex flex-1 flex-col">
-            {children}
-          </main>
-          <SiteFooter />
+          <div className="flex min-w-0 flex-1 flex-col">
+            <main id="content" tabIndex={-1} className="page-enter flex flex-1 flex-col">
+              {children}
+            </main>
+            <SiteFooter />
+          </div>
         </div>
         <Analytics />
       </body>
